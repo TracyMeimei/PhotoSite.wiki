@@ -9,4 +9,4 @@ Yotube URL: https://www.youtube.com/watch?v=MexH1fnjPOI
 
 ### Section 2: Demonstration of Application working
 Choose EC2 on Amazon AWS console
-![](C:\Users\Xiaomei Yu\Desktop\2020\20 Websyetem\New folder\1.1.png)
+
